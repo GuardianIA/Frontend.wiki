@@ -1,0 +1,31 @@
+h1. 📋 Requisitos del Sistema de GuardianIA
+
+h2. ✅ Requisitos Funcionales
+
+|. ID |. Descripción |_. Criterios de aceptación |
+| RF1 | Registro de usuarios mediante ID de Telegram. | * El bot registra automáticamente el ID al usar /start. <br> * El usuario aparece en la base de datos con estado “activo”. |
+| RF2 | Autenticación y autorización con JWT. | * Los tokens expiran tras un tiempo configurable. <br> * Los endpoints protegidos solo aceptan solicitudes con JWT válido. |
+| RF3 | Reconocimiento facial de residentes autorizados. | * Precisión ≥ 80% en condiciones normales. <br> * Posibilidad de registrar y actualizar embeddings faciales. |
+| RF4 | Detección de visitantes desconocidos. | * Alerta generada en menos de 3 segundos tras detección. <br> * Imagen del visitante adjunta en la alerta. |
+| RF5 | Detección de objetos sospechosos (armas, mochilas, máscaras). | * Precisión ≥ 70% en dataset de prueba. <br> * Alerta con tipo de objeto y nivel de confianza. |
+| RF6 | Detección de palabras SOS por voz. | * Precisión ≥ 85% en pruebas de audio. <br> * Alerta SOS enviada en menos de 5 segundos. |
+| RF7 | Detección de palabras SOS por texto en Telegram. | * Mensaje detectado en < 2 segundos. <br> * Alerta SOS enviada a contactos de emergencia. |
+| RF8 | Envío de alertas en tiempo real vía Telegram. | * Notificación incluye texto, imagen y ubicación. <br> * Tiempo de entrega ≤ 3 segundos tras evento. |
+| RF9 | Marcar alertas como resueltas desde Telegram. | * Comando /resolver <ID> cambia estado a “resuelto”. <br> * El dashboard refleja el cambio en tiempo real. |
+| RF10 | Scraping de noticias de seguridad en la zona. | * Noticias filtradas por palabras clave (robo, asalto). <br> * Integración con el Alert-Service. |
+| RF11 | Dashboard web para administración y visualización. | * Acceso protegido con JWT. <br> * Filtros por fecha, tipo de evento y usuario. |
+| RF12 | Generación de reportes PDF desde el dashboard. | * PDF incluye fecha, eventos y estado de resolución. <br> * Generación en menos de 5 segundos. |
+
+h2. ⚙️ Requisitos No Funcionales
+
+|. ID |. Descripción |_. Criterios de aceptación |
+| RNF1 | Procesamiento en tiempo real con latencia máxima de 3 segundos. | * Latencia promedio < 3s en pruebas de carga. |
+| RNF2 | Disponibilidad mínima del sistema del 95%. | * Métricas de uptime ≥ 95% en monitoreo mensual. |
+| RNF3 | Comunicación segura mediante HTTPS. | * Certificados TLS válidos en producción. |
+| RNF4 | Almacenamiento seguro de imágenes y datos biométricos. | * Cifrado AES-256 aplicado a la base de datos y almacenamiento. |
+| RNF5 | Cumplimiento con la Ley 1581/2012 y Decreto 1377/2013. | * Documentación de políticas de privacidad aprobada. |
+| RNF6 | Escalabilidad para soportar múltiples cámaras y usuarios. | * Pruebas con ≥ 10 cámaras sin pérdida de rendimiento. |
+| RNF7 | Rendimiento del bot en menos de 2 segundos. | * Pruebas de tiempo de respuesta ≤ 2s. |
+| RNF8 | Dashboard responsive para móviles y navegadores modernos. | * Pruebas en Chrome, Firefox y móviles Android/iOS. |
+| RNF9 | Modularidad de los microservicios. | * Cada microservicio puede desplegarse sin afectar a los demás. |
+| RNF10 | Buenas prácticas de seguridad (OWASP). | * Análisis estático sin vulnerabilidades críticas. |
