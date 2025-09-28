@@ -24,7 +24,7 @@ h2. ⚙️ Requisitos No Funcionales
 | RNF3 | Comunicación segura mediante HTTPS. | * Certificados TLS válidos en producción. |
 | RNF4 | Almacenamiento seguro de imágenes y datos biométricos. | * Cifrado AES-256 aplicado a la base de datos y almacenamiento. |
 | RNF5 | Cumplimiento con la Ley 1581/2012 y Decreto 1377/2013. | * Documentación de políticas de privacidad aprobada. |
-| RNF6 | Escalabilidad para soportar múltiples cámaras y usuarios. | * Pruebas con ≥ 10 cámaras sin pérdida de rendimiento. |
+| RNF6 | Escalabilidad para soportar múltiples cámaras y usuarios. | * Pruebas con = 5 cámaras sin pérdida de rendimiento. |
 | RNF7 | Rendimiento del bot en menos de 2 segundos. | * Pruebas de tiempo de respuesta ≤ 2s. |
 | RNF8 | Dashboard responsive para móviles y navegadores modernos. | * Pruebas en Chrome, Firefox y móviles Android/iOS. |
 | RNF9 | Modularidad de los microservicios. | * Cada microservicio puede desplegarse sin afectar a los demás. |
